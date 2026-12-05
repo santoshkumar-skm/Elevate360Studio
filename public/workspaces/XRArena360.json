@@ -1,0 +1,406 @@
+{
+  "version": "2.0.0",
+  "name": "Interactive Multi-Scene Experience",
+  "description": "A demo workspace with multiple scenes connected via navigation panels",
+  "startSceneId": "scene-01",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "name": "Lobby Area",
+      "description": "Introduction scene with navigation options",
+      "dome": {
+        "type": "photo",
+        "url": "env/01-Lift Lobby.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": true,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      },
+      "objects": [
+        {
+          "position": {
+            "x": 0.12196464240551,
+            "y": 0.09979193359613422,
+            "z": 4.680010223388674
+          },
+          "rotation": {
+            "x": -0.004693922195798072,
+            "y": 0.02117730283188209,
+            "z": 0.0008568057885005131
+          },
+          "scaling": {
+            "x": 1.2108812700390774,
+            "y": 1.210877842459147,
+            "z": 1.2108759327513918
+          },
+          "type": "text",
+          "text": "Web XR - Training Module 01",
+          "width": 1.4530575240468928,
+          "height": 0.7265267054754883
+        },
+        {
+          "position": {
+            "x": -0.11454188078641891,
+            "y": -0.08762146532535553,
+            "z": -4.609152793884277
+          },
+          "rotation": {
+            "x": -0.00044376146216666977,
+            "y": 3.1060906938328965,
+            "z": 0.00000813674429015432
+          },
+          "scaling": {
+            "x": 1.5392077084116467,
+            "y": 1.5392140474029576,
+            "z": 1.5392117964993015
+          },
+          "type": "navigation",
+          "navigationTitle": "Navigate to SES R & D Lab",
+          "navigationQuestion": "Think Of Future Think Of XR",
+          "navigationOptions": [
+            {
+              "label": "Card Swipe Entry",
+              "targetSceneId": "scene-1771487599776"
+            }
+          ],
+          "width": 1.5392077084116467,
+          "height": 1.5392140474029576
+        }
+      ]
+    },
+    {
+      "id": "scene-1771483066245",
+      "name": "XR Lab",
+      "description": "Introduction scene with navigation options",
+      "dome": {
+        "type": "video",
+        "url": "env/10 - Lab room Video.mp4",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": true,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      },
+      "objects": [
+        {
+          "position": {
+            "x": 0.7455044984817505,
+            "y": 0.6282567381858826,
+            "z": -4.443380355834961
+          },
+          "rotation": {
+            "x": -0.05118712995627917,
+            "y": 2.917941639139974,
+            "z": -0.003178288159398611
+          },
+          "scaling": {
+            "x": 1.3007324860258318,
+            "y": 1.3007286060124252,
+            "z": 1.3007276103294128
+          },
+          "type": "text",
+          "text": "XR Arena                         Immersive Experence Center",
+          "width": 1.5608789832309982,
+          "height": 0.7804371636074551
+        },
+        {
+          "position": {
+            "x": 4.523008823394775,
+            "y": -0.2536311745643616,
+            "z": -1.142168402671814
+          },
+          "rotation": {
+            "x": 0.012817612027988898,
+            "y": 1.7065121802671546,
+            "z": -0.0017979613662282127
+          },
+          "scaling": {
+            "x": 1.258267515896655,
+            "y": 1.2582682494780466,
+            "z": 1.2582712767635458
+          },
+          "type": "navigation",
+          "navigationTitle": "There's always time for Coffee",
+          "navigationQuestion": "-- take a break --",
+          "navigationOptions": [
+            {
+              "label": "Pantary",
+              "targetSceneId": "scene-1771490144551"
+            },
+            {
+              "label": "Corridor",
+              "targetSceneId": "scene-1771490202815"
+            }
+          ],
+          "width": 1.258267515896655,
+          "height": 1.2582682494780466
+        },
+        {
+          "position": {
+            "x": -4.3064775466918945,
+            "y": -0.06266199052333832,
+            "z": -0.601293683052063
+          },
+          "rotation": {
+            "x": -0.023961036894527516,
+            "y": -1.7893658844656413,
+            "z": -0.0032607160719341118
+          },
+          "scaling": {
+            "x": 1.3198513335751225,
+            "y": 1.3198472248080269,
+            "z": 1.3198521329268624
+          },
+          "type": "navigation",
+          "navigationTitle": "Connect People Create Future",
+          "navigationQuestion": "Change World With Technology",
+          "navigationOptions": [
+            {
+              "label": "Cubicle",
+              "targetSceneId": "scene-1771491232671"
+            },
+            {
+              "label": "Common Connect",
+              "targetSceneId": "scene-1771490211328"
+            }
+          ],
+          "width": 1.3198513335751225,
+          "height": 1.3198472248080269
+        },
+        {
+          "position": {
+            "x": -0.12197989970445633,
+            "y": -0.6666626930236816,
+            "z": -0.16162832081317902
+          },
+          "rotation": {
+            "x": -0.03789016431994747,
+            "y": -1.632661267378076,
+            "z": -0.002748587717921099
+          },
+          "scaling": {
+            "x": 0.262676814553028,
+            "y": 0.262676814553028,
+            "z": 0.262676814553028
+          },
+          "type": "3dmodel",
+          "modelUrl": "3d-models/frigate.glb"
+        }
+      ]
+    },
+    {
+      "id": "scene-1771487599776",
+      "name": "Card Swipe",
+      "description": "New scene",
+      "objects": [
+        {
+          "position": {
+            "x": -3.9840381145477295,
+            "y": 0.13290873169898987,
+            "z": 0.04112892597913742
+          },
+          "rotation": {
+            "x": 0.0011935596293480106,
+            "y": -1.543389855890453,
+            "z": 0.00007701706894149951
+          },
+          "scaling": {
+            "x": 1.7287688248751378,
+            "y": 1.7287686315351092,
+            "z": 1.7287698168915606
+          },
+          "type": "navigation",
+          "navigationTitle": "Navigation",
+          "navigationQuestion": "Tap your ID card here",
+          "navigationOptions": [
+            {
+              "label": "Floor Area",
+              "targetSceneId": "scene-1771490168852"
+            },
+            {
+              "label": "Lift Lobby",
+              "targetSceneId": "scene-01"
+            }
+          ],
+          "width": 1.7287688248751378,
+          "height": 1.7287686315351092
+        }
+      ],
+      "dome": {
+        "type": "photo",
+        "url": "env/02- Card Swipe bay.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771490144551",
+      "name": "Pantry",
+      "description": "New scene",
+      "objects": [
+        {
+          "position": {
+            "x": -0.18810950219631195,
+            "y": -0.08893027901649475,
+            "z": -3.834697723388672
+          },
+          "rotation": {
+            "x": 0.0003185735458315454,
+            "y": -3.10535971428033,
+            "z": -0.00005093476331164294
+          },
+          "scaling": {
+            "x": 1.918976129061476,
+            "y": 1.918976406782136,
+            "z": 1.9189771769982378
+          },
+          "type": "navigation",
+          "navigationTitle": "Navigation",
+          "navigationQuestion": "Where to next?",
+          "navigationOptions": [
+            {
+              "label": "XR Arena",
+              "targetSceneId": "scene-1771483066245"
+            },
+            {
+              "label": "Corridor",
+              "targetSceneId": "scene-1771490202815"
+            }
+          ],
+          "width": 1.918976129061476,
+          "height": 1.918976406782136
+        }
+      ],
+      "dome": {
+        "type": "photo",
+        "url": "env/07 - Pantry.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771490168852",
+      "name": "Floor",
+      "description": "New scene",
+      "objects": [
+        {
+          "position": {
+            "x": 4.514438629150391,
+            "y": 0.06332371383905411,
+            "z": 0.834486186504364
+          },
+          "rotation": {
+            "x": 0.0024290965401843516,
+            "y": 1.3798567515788922,
+            "z": 0.000004952215658220781
+          },
+          "scaling": {
+            "x": 1.786833839921872,
+            "y": 1.7868322398231353,
+            "z": 1.78683388637038
+          },
+          "type": "navigation",
+          "navigationTitle": "Walk-In to XR Arena",
+          "navigationQuestion": "",
+          "navigationOptions": [
+            {
+              "label": "XR Arena",
+              "targetSceneId": "scene-1771483066245"
+            },
+            {
+              "label": "Meeting Room",
+              "targetSceneId": "scene-1771490184507"
+            }
+          ],
+          "width": 1.786833839921872,
+          "height": 1.7868322398231353
+        }
+      ],
+      "dome": {
+        "type": "photo",
+        "url": "env/03 - Floor.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771490184507",
+      "name": "Meeting Room",
+      "description": "New scene",
+      "objects": [],
+      "dome": {
+        "type": "photo",
+        "url": "env/08 - Meeting room.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771490202815",
+      "name": "Corridor",
+      "description": "New scene",
+      "objects": [],
+      "dome": {
+        "type": "photo",
+        "url": "env/06 - Corridor.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771490211328",
+      "name": "Coomon Meet Up",
+      "description": "New scene",
+      "objects": [],
+      "dome": {
+        "type": "photo",
+        "url": "env/05 - Common Meeting hall.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    },
+    {
+      "id": "scene-1771491232671",
+      "name": "Cubicle",
+      "description": "New scene",
+      "objects": [],
+      "dome": {
+        "type": "photo",
+        "url": "env/04 - Cubicle.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": false,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    }
+  ]
+}

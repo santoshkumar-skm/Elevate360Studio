@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    env_file: server/production.env
+    volumes:
+      - xr-data:/data
+    restart: unless-stopped
+  gateway:
+    image: caddy:2-alpine
+    environment:
+      XR_DOMAIN: ${XR_DOMAIN:?Set the public hostname}
+      XR_USER: ${XR_USER:?Set the editor username}
+      XR_PASSWORD_HASH: ${XR_PASSWORD_HASH:?Set a Caddy password hash}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile.production:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    restart: unless-stopped
+volumes:
+  xr-data:
+  caddy-data:

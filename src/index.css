@@ -1,0 +1,109 @@
+:root {
+  /* ── Studio Design Tokens ── */
+  --color-bg-deep: #000028;
+  --color-bg-primary: #00002F;
+  --color-bg-surface: #0A0A3A;
+  --color-bg-elevated: #141450;
+  --color-bg-card: #1B1B52;
+  --color-bg-input: #0D0D3B;
+
+  --color-accent: #009999;
+  --color-accent-bright: #00CCCC;
+  --color-accent-glow: #00FFB9;
+  --color-accent-hover: #00B3B3;
+
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B8B8CC;
+  --color-text-muted: #7A7A99;
+
+  --color-border: rgba(0, 204, 204, 0.15);
+  --color-border-active: rgba(0, 204, 204, 0.4);
+
+  --color-error: #FF5252;
+  --color-success: #00E676;
+
+  --gradient-accent: linear-gradient(135deg, #009999 0%, #00CCCC 100%);
+  --gradient-accent-hover: linear-gradient(135deg, #00B3B3 0%, #00E0E0 100%);
+  --gradient-bg: linear-gradient(160deg, #000028 0%, #0A0A3A 50%, #141450 100%);
+  --gradient-card: linear-gradient(145deg, rgba(20, 20, 80, 0.6) 0%, rgba(10, 10, 58, 0.4) 100%);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 40, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 40, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 40, 0.5);
+  --shadow-glow: 0 0 20px rgba(0, 204, 204, 0.15);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-deep);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-accent-bright);
+  text-decoration: inherit;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--color-accent-glow);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-bg-deep);
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+button {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--color-bg-elevated);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  border-color: var(--color-accent);
+  background-color: var(--color-bg-card);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

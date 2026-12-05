@@ -1,0 +1,10 @@
+.git
+.vercel
+node_modules
+target
+dist
+**/.env*
+**/*.env
+server/data
+*.log
+dist-pages

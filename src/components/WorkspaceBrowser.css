@@ -1,0 +1,249 @@
+/* Workspace Browser Wrapper Styles */
+.workspace-browser-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Loading Overlay */
+.workspace-loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(44, 62, 80, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.workspace-loading-overlay .spinner {
+    width: 44px;
+    height: 44px;
+    border: 3px solid rgba(0, 160, 160, 0.15);
+    border-top-color: #00A0A0;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 20px;
+}
+
+.workspace-loading-overlay p {
+    color: #FFFFFF;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Error Banner */
+.workspace-error-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, rgba(255, 82, 82, 0.9) 0%, rgba(200, 40, 40, 0.9) 100%);
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    box-shadow: var(--shadow-md);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.workspace-error-banner span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.workspace-error-banner button {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    transition: all 0.2s;
+}
+
+.workspace-error-banner button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Success Banner */
+.workspace-success-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, rgba(0, 230, 118, 0.9) 0%, rgba(0, 180, 90, 0.9) 100%);
+    color: #000028;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    box-shadow: var(--shadow-md);
+}
+
+.workspace-success-banner span {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.workspace-success-banner button {
+    background: rgba(0, 0, 40, 0.15);
+    border: 1px solid rgba(0, 0, 40, 0.2);
+    color: #000028;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    transition: all 0.2s;
+}
+
+.workspace-success-banner button:hover {
+    background: rgba(0, 0, 40, 0.25);
+}
+
+/* Save Bar */
+.workspace-save-bar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px 24px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #D9DFE8;
+}
+
+.workspace-save-button {
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #00A0A0 0%, #00B8B8 100%);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+}
+
+.workspace-save-button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #00B8B8 0%, #00D0D0 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 160, 160, 0.3);
+}
+
+.workspace-save-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.workspace-save-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Name-prompt dialog */
+.workspace-name-dialog-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(44, 62, 80, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1100;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.workspace-name-dialog {
+    background: #FFFFFF;
+    border: 1px solid #D9DFE8;
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    width: 360px;
+    max-width: 90%;
+    box-shadow: 0 8px 24px rgba(44, 62, 80, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.workspace-name-dialog-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2C3E50;
+}
+
+.workspace-name-dialog-input {
+    width: 100%;
+    padding: 10px 14px;
+    background: #F5F6F8;
+    border: 1px solid #D9DFE8;
+    border-radius: var(--radius-sm);
+    color: #2C3E50;
+    font-size: 0.95rem;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.workspace-name-dialog-input:focus {
+    border-color: #00A0A0;
+    box-shadow: 0 0 0 3px rgba(0, 160, 160, 0.1);
+}
+
+.workspace-name-dialog-input::placeholder {
+    color: #9BA7BC;
+}
+
+.workspace-name-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.workspace-name-dialog-btn {
+    padding: 9px 20px;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.workspace-name-dialog-btn--cancel {
+    background: #F5F6F8;
+    color: #9BA7BC;
+    border: 1px solid #D9DFE8;
+}
+
+.workspace-name-dialog-btn--cancel:hover {
+    background: #FFFFFF;
+    border-color: #00A0A0;
+    color: #2C3E50;
+}
+
+.workspace-name-dialog-btn--save {
+    background: linear-gradient(135deg, #00A0A0 0%, #00B8B8 100%);
+    color: #fff;
+}
+
+.workspace-name-dialog-btn--save:hover:not(:disabled) {
+    background: linear-gradient(135deg, #00B8B8 0%, #00D0D0 100%);
+    box-shadow: 0 4px 12px rgba(0, 160, 160, 0.3);
+}
+
+.workspace-name-dialog-btn--save:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

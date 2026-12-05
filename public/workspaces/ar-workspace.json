@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "name": "New Workspace",
+  "description": "A new empty workspace",
+  "startSceneId": "scene-1772527767921",
+  "scenes": [
+    {
+      "id": "scene-1772527767921",
+      "name": "Main Scene",
+      "description": "Main scene",
+      "objects": [
+        {
+          "name": "__root__",
+          "position": {
+            "x": 0.3591303825378418,
+            "y": -0.10904175043106079,
+            "z": -0.07594453543424606
+          },
+          "rotation": {
+            "x": 0,
+            "y": -1.5707963267948963,
+            "z": 0
+          },
+          "scaling": {
+            "x": 0.25999999046325684,
+            "y": 0.25999999046325684,
+            "z": 0.25999999046325684
+          },
+          "type": "3dmodel",
+          "modelUrl": "3d-models/frigate.glb"
+        }
+      ],
+      "dome": {
+        "type": "photo",
+        "url": "env/env01.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": true,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      },
+      "objectTransformSpace": "dome",
+      "cameraState": {
+        "mode": "arc-rotate",
+        "alpha": -10.975345528257614,
+        "beta": 1.3893409170401723,
+        "radius": 3.286664768888302,
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "name": "Workspace Template 01",
+  "description": "A new empty workspace",
+  "startSceneId": "scene-1773339906548",
+  "scenes": [
+    {
+      "id": "scene-1773339906548",
+      "name": "Main Scene",
+      "description": "Main scene",
+      "objects": [],
+      "dome": {
+        "type": "photo",
+        "url": "env/env01.jpg",
+        "size": 200,
+        "resolution": 32,
+        "clickToPlay": true,
+        "autoPlay": true,
+        "loop": true,
+        "rotation": 0
+      }
+    }
+  ]
+}

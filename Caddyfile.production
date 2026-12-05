@@ -1,0 +1,6 @@
+{$XR_DOMAIN} {
+    basic_auth {
+        {$XR_USER} {$XR_PASSWORD_HASH}
+    }
+    reverse_proxy app:3001
+}

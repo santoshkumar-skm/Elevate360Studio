@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "name": "Interactive Multi-Scene Experience",
+  "description": "A demo workspace with multiple scenes connected via navigation panels",
+  "startSceneId": "scene-01",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "name": "New Scene",
+      "description": "Introduction scene with navigation options",
+      "dome": {
+        "type": "photo",
+        "url": "env/env01.jpg",
+        "size": 10,
+        "resolution": 32,
+        "clickToPlay": true,
+        "autoPlay": true,
+        "loop": true
+      },
+      "objects": []
+    }
+  ]
+}
